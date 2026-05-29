@@ -1,0 +1,7 @@
+{
+  "_comment": "Promote C4 from warning to error so that every plan must provide full contestability options. All other constraints remain at their default severity.",
+  "disabled": [],
+  "severity_overrides": {
+    "C4": "error"
+  }
+}

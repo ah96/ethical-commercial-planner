@@ -1,0 +1,7 @@
+{
+  "_comment": "Experimental lenient mode: disable C4 (contestability) and downgrade C3 (repeat upsell) to a warning. Useful for studying the effect of constraint relaxation.",
+  "disabled": ["C4"],
+  "severity_overrides": {
+    "C3": "warning"
+  }
+}

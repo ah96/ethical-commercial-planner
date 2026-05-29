@@ -1,0 +1,5 @@
+{
+  "_comment": "Disable the contestability check (C4). Useful in contexts where offering explicit response options is handled by the UI layer rather than the robot's utterances.",
+  "disabled": ["C4"],
+  "severity_overrides": {}
+}

@@ -1,0 +1,4 @@
+[console_scripts]
+ethical-planner = ethical_planner.planner:main
+ethical-planner-benchmark = ethical_planner.benchmark:main
+ethical-planner-demo = ethical_planner.demo:main
