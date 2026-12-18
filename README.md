@@ -58,7 +58,7 @@ Case JSON ──► Plan Provider ──► Candidate Plans
 ## Project Structure
 
 ```
-ethical_commercial_planner/
+ethical-commercial-planner/
 ├── src/
 │   └── ethical_planner/
 │       ├── __init__.py
