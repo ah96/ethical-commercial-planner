@@ -1,0 +1,18 @@
+# Python caches: written on every run, different for every Python version
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Package metadata that "pip install -e ." writes from pyproject.toml and README.md
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+
+# API keys of the LLM providers must never be committed
+.env
