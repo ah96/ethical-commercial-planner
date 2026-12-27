@@ -52,8 +52,8 @@ ethical-planner-benchmark = "ethical_planner.benchmark:main"
 ethical-planner-demo      = "ethical_planner.demo:main"
 
 [project.urls]
-Repository = "https://github.com/YOUR_USERNAME/ethical-commercial-planner"
-Issues     = "https://github.com/YOUR_USERNAME/ethical-commercial-planner/issues"
+Repository = "https://github.com/ah96/ethical-commercial-planner"
+Issues     = "https://github.com/ah96/ethical-commercial-planner/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]

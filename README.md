@@ -1,10 +1,15 @@
 # Ethical Commercial Planner
 
-[![CI](https://github.com/YOUR_USERNAME/ethical-commercial-planner/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/ethical-commercial-planner/actions/workflows/ci.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A proof-of-concept for **ethically constrained LLM-assisted interaction planning** in commercial Human-Robot Interaction (HRI).
+
+It implements the idea of our paper, which proposes to verify the interaction plans of an LLM against explicit ethical invariants before a robot executes them:
+
+> A. Halilovic, S. Krivic, D. S. Carvalho and S. Ahmad (2026), "Ethical Invariant Verification for LLM-Based Commercial Service Robots", in Proceedings of the 1st Workshop on Ethical Design in Human-Robot Interaction: Current State, Challenges, and Future Directions, ICSR 2026, London, UK, pp. 32-38. [PDF](https://hcai.etf.unsa.ba/assets/publications/hcai2026p06.pdf)
+
+The paper describes the framework. This code and its results are not part of the paper.
 
 ## Overview
 
@@ -98,9 +103,7 @@ ethical-commercial-planner/
 │       ├── no_c4.json              # Disable contestability check
 │       ├── strict.json             # Promote C4 to error severity
 │       └── lenient.json            # Disable C4, downgrade C3 to warning
-├── outputs/                        # Generated results (git-ignored)
-├── .github/workflows/ci.yml
-├── .env.example
+├── outputs/                        # Generated results
 ├── pyproject.toml
 └── LICENSE
 ```
@@ -110,7 +113,7 @@ ethical-commercial-planner/
 ### 1. Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ethical-commercial-planner.git
+git clone https://github.com/ah96/ethical-commercial-planner.git
 cd ethical-commercial-planner
 
 # Core install (no LLM SDKs required for stub mode)
@@ -154,10 +157,12 @@ Output:   outputs/restaurant_result.json
 
 ### 3. Run with a real LLM
 
-Copy `.env.example` to `.env` and fill in the key(s) you need:
+Set the key of the provider you use as an environment variable:
 
 ```bash
-cp .env.example .env
+export ANTHROPIC_API_KEY=...   # Claude
+export OPENAI_API_KEY=...      # OpenAI
+export GOOGLE_API_KEY=...      # Gemini
 ```
 
 ```bash
@@ -558,9 +563,6 @@ pip install -e ".[dev]"
 pytest                                          # run 134 tests
 pytest --cov=ethical_planner --cov-report=term-missing
 ruff check src/ tests/
-make test                                       # shortcut
-make lint
-make demo                                       # run interactive demo
 ```
 
 ## Paper Framing

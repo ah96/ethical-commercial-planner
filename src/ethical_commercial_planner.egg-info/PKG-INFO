@@ -3,8 +3,8 @@ Name: ethical-commercial-planner
 Version: 0.1.0
 Summary: Ethically constrained LLM-assisted interaction planning for commercial HRI
 License: MIT
-Project-URL: Repository, https://github.com/YOUR_USERNAME/ethical-commercial-planner
-Project-URL: Issues, https://github.com/YOUR_USERNAME/ethical-commercial-planner/issues
+Project-URL: Repository, https://github.com/ah96/ethical-commercial-planner
+Project-URL: Issues, https://github.com/ah96/ethical-commercial-planner/issues
 Keywords: ethics,HRI,LLM,interaction planning,robot
 Classifier: Development Status :: 3 - Alpha
 Classifier: Intended Audience :: Science/Research
@@ -41,7 +41,6 @@ Dynamic: license-file
 
 # Ethical Commercial Planner
 
-[![CI](https://github.com/YOUR_USERNAME/ethical-commercial-planner/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/ethical-commercial-planner/actions/workflows/ci.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -144,7 +143,7 @@ ethical_commercial_planner/
 ### 1. Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ethical-commercial-planner.git
+git clone https://github.com/ah96/ethical-commercial-planner.git
 cd ethical-commercial-planner
 
 # Core install (no LLM SDKs required for stub mode)
